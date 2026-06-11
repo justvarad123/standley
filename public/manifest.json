@@ -1,0 +1,22 @@
+{
+  "short_name": "VoiceDelegate",
+  "name": "Voice Delegate AI Agent - STANDLEY",
+  "description": "Autonomously join meeting dial-ins, speak contextually on your behalf, and digest engineering standup actions.",
+  "icons": [
+    {
+      "src": "placeholder-icon.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "placeholder-icon.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ],
+  "start_url": "/",
+  "background_color": "#4f46e5",
+  "theme_color": "#4f46e5",
+  "display": "standalone",
+  "orientation": "portrait"
+}
